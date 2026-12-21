@@ -7,9 +7,9 @@ trigger:
 
 variables:
   - name: WINDOWS_TOOLKIT_URL
-    value: https://registrationcenter-download.intel.com/akdlm/IRC_NAS/728c4418-1b40-47a9-ad51-31530fb27c94/intel-oneapi-toolkit-2026.2.0.661_offline.exe
+    value: https://registrationcenter-download.intel.com/akdlm/IRC_NAS/e228267d-affe-4f42-b1f6-dabb789fe8f3/intel-oneapi-toolkit-2026.3.0.487_offline.exe
   - name: LINUX_TOOLKIT_URL
-    value: https://registrationcenter-download.intel.com/akdlm/IRC_NAS/902d3dfc-ece4-4282-9a4a-48020ca454e6/intel-oneapi-toolkit-2026.2.0.667_offline.sh
+    value: https://registrationcenter-download.intel.com/akdlm/IRC_NAS/55c47213-f11f-4715-83a6-51bc0416757c/intel-oneapi-toolkit-2026.3.0.488_offline.sh
   - name: WINDOWS_CPP_COMPONENTS
     value: intel.oneapi.win.cpp-dpcpp-common
   - name: WINDOWS_FORTRAN_COMPONENTS
@@ -31,9 +31,9 @@ variables:
   - name: SAMPLES_TAG
     value: master
   - name: COMPILER_VERSION
-    value: 2026.2
+    value: 2026.3
   - name: TBB_VERSION
-    value: 2023.2
+    value: 2023.3
   - name: VS_VER
     value: vs2022
 
