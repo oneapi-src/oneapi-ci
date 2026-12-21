@@ -6,10 +6,10 @@ version: 2.1
 parameters:
   WINDOWS_TOOLKIT_URL:
     type: string
-    default: "https://registrationcenter-download.intel.com/akdlm/IRC_NAS/728c4418-1b40-47a9-ad51-31530fb27c94/intel-oneapi-toolkit-2026.2.0.661_offline.exe"
+    default: "https://registrationcenter-download.intel.com/akdlm/IRC_NAS/e228267d-affe-4f42-b1f6-dabb789fe8f3/intel-oneapi-toolkit-2026.3.0.487_offline.exe"
   LINUX_TOOLKIT_URL:
     type: string
-    default: "https://registrationcenter-download.intel.com/akdlm/IRC_NAS/902d3dfc-ece4-4282-9a4a-48020ca454e6/intel-oneapi-toolkit-2026.2.0.667_offline.sh"
+    default: "https://registrationcenter-download.intel.com/akdlm/IRC_NAS/55c47213-f11f-4715-83a6-51bc0416757c/intel-oneapi-toolkit-2026.3.0.488_offline.sh"
   WINDOWS_CPP_COMPONENTS:
     type: string
     default: "intel.oneapi.win.cpp-dpcpp-common"
@@ -42,10 +42,10 @@ parameters:
     default: "master"
   COMPILER_VERSION:
     type: string
-    default: "2026.2"
+    default: "2026.3"
   TBB_VERSION:
     type: string
-    default: "2023.2"
+    default: "2023.3"
   VS_VER:
     type: string
     default: "vs2017"
